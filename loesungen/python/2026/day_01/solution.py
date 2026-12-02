@@ -11,7 +11,6 @@ def main():
         else:
             hashmap[item] += 1
     sorted_hashmap: dict[int, int] = dict(sorted(hashmap.items(), key=lambda item: item[1], reverse=True))
-    print(sorted_hashmap)
 
     product_highest: int = 1
     for i in range(0, 3):
@@ -21,7 +20,8 @@ def main():
     for i in range(1, 4):
         product_lowest *= list(sorted_hashmap.keys())[-i]
 
-    print(product_highest)
+    print(f"part 1: {product_highest}")
+    print(f"part 2: {product_lowest}")
     print(product_lowest)
 
 if __name__ == "__main__":
